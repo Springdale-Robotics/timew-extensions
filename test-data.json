@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "start": "20260202T090000Z",
+    "end": "20260202T113000Z",
+    "tags": ["work"],
+    "annotation": "Morning standup and code review"
+  },
+  {
+    "id": 2,
+    "start": "20260202T120000Z",
+    "end": "20260202T133000Z",
+    "tags": ["work", "meeting"],
+    "annotation": "Sprint planning session"
+  },
+  {
+    "id": 3,
+    "start": "20260202T140000Z",
+    "end": "20260202T170000Z",
+    "tags": ["work", "coding"],
+    "annotation": "Implement user auth feature"
+  },
+  {
+    "id": 4,
+    "start": "20260201T083000Z",
+    "end": "20260201T120000Z",
+    "tags": ["personal"],
+    "annotation": "Side project - timew extensions"
+  },
+  {
+    "id": 5,
+    "start": "20260201T130000Z",
+    "end": "20260201T143000Z",
+    "tags": ["admin"],
+    "annotation": "Expense reports and email"
+  },
+  {
+    "id": 6,
+    "start": "20260131T100000Z",
+    "end": "20260131T123000Z",
+    "tags": ["work", "bugfix"],
+    "annotation": "Fix login redirect issue"
+  },
+  {
+    "id": 7,
+    "start": "20260131T140000Z",
+    "end": "20260131T180000Z",
+    "tags": ["work"],
+    "annotation": "Database migration planning"
+  }
+]

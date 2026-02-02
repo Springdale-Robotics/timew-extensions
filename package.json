@@ -1,0 +1,15 @@
+{
+  "name": "timew-table",
+  "version": "1.0.0",
+  "description": "Timewarrior extension that displays time entries in a formatted table with dates, times, durations, and annotations",
+  "main": "table.js",
+  "scripts": {
+    "setup": "./setup.sh"
+  },
+  "keywords": ["timewarrior", "timew", "extension", "report", "cli"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cli-table3": "^0.6.5"
+  }
+}
